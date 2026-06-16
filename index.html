@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+	<title>Father Store | متجر الملابس والأحذية</title>
+	<meta name="description" content="Father Store متجر ملابس وأحذية في العراق — تسوق ملابس وأحذية وإكسسوارات بأسعار بالدينار العراقي." />
+	<meta name="robots" content="index,follow" />
+	<link rel="canonical" href="https://fatherstore.com/" />
+	<meta property="og:type" content="website" />
+	<meta property="og:title" content="Father Store | متجر الملابس والأحذية" />
+	<meta property="og:description" content="تسوق ملابس وأحذية وإكسسوارات — طلب سريع وسلة تسوق." />
+	<meta property="og:url" content="https://fatherstore.com/" />
+	<meta name="twitter:card" content="summary_large_image" />
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+	<header class="header">
+		<div class="container header__inner">
+			<div class="brand">
+				<div class="brand__logo" aria-hidden="true">BS</div>
+				<div class="brand__text">
+					<div class="brand__name">Father Store</div>
+					<div class="brand__tag">ملابس • أحذية • عروض أسبوعية</div>
+				</div>
+			</div>
+
+			<nav class="nav" aria-label="روابط رئيسية">
+				<a href="#products">المنتجات</a>
+				<a href="#features">لماذا Father Store؟</a>
+				<a href="#faq">الأسئلة</a>
+			</nav>
+
+			<div class="header__actions">
+				<button class="icon-btn" id="openCartBtn" type="button" aria-label="فتح السلة">
+					<span class="icon">🛒</span>
+					<span class="badge" id="cartCount">0</span>
+				</button>
+			</div>
+		</div>
+	</header>
+
+	<main>
+		<section class="hero">
+			<div class="container hero__inner">
+				<div>
+					<h1 class="hero__title">تجربة تسوق زرقاء ومرتبة — ملابس وأحذية لكل الأذواق</h1>
+					<p class="hero__subtitle">اختر منتجاتك، أضفها إلى السلة، وقدّم طلبك بسهولة. (نموذج جاهز ويمكن ربطه لاحقًا ببوابة دفع أو واتساب.)</p>
+
+					<div class="hero__cta">
+						<a class="btn btn--primary" href="#products">تصفح المنتجات</a>
+						<button class="btn btn--ghost" id="scrollToCheckout" type="button">انتقل لطلب الشراء</button>
+					</div>
+
+					<div class="trust">
+						<div class="trust__item">شحن داخل العراق</div>
+						<div class="trust__item">استبدال خلال 7 أيام</div>
+						<div class="trust__item">دفع عند الاستلام (اختياري)</div>
+					</div>
+				</div>
+
+				<div class="hero__card">
+					<div class="hero__cardTop">
+						<div class="pill">عرض اليوم</div>
+						<div class="price">خصم 15% على الأحذية الرياضية</div>
+					</div>
+					<div class="hero__cardBody">
+						<ul class="checklist">
+							<li>واجهة عربية RTL</li>
+							<li>فلترة حسب الفئة والمقاس</li>
+							<li>سلة + نموذج طلب</li>
+							<li>دينار عراقي (IQD)</li>
+						</ul>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section id="products" class="section">
+			<div class="container">
+				<div class="section__head">
+					<h2>المنتجات</h2>
+					<p>يمكنك تعديل المنتجات من ملف <span class="mono">products.json</span>.</p>
+				</div>
+
+				<div class="toolbar">
+					<div class="toolbar__group">
+						<label class="label" for="searchInput">بحث</label>
+						<input id="searchInput" class="input" type="search" placeholder="مثال: حذاء رياضي" />
+					</div>
+
+					<div class="toolbar__group">
+						<label class="label" for="categorySelect">الفئة</label>
+						<select id="categorySelect" class="select"></select>
+					</div>
+
+					<div class="toolbar__group">
+						<label class="label" for="sizeSelect">المقاس</label>
+						<select id="sizeSelect" class="select"></select>
+					</div>
+				</div>
+
+				<div id="productGrid" class="grid" aria-live="polite"></div>
+			</div>
+		</section>
+
+		<section id="features" class="section section--alt">
+			<div class="container">
+				<div class="section__head">
+					<h2>لماذا Father Store؟</h2>
+					<p>تصميم نظيف واحترافي مع تركيز على السرعة وسهولة الطلب.</p>
+				</div>
+				<div class="cards">
+					<div class="infoCard">
+						<h3>ألوان زرقاء أنيقة</h3>
+						<p>تدرجات زرقاء مع تباين جيد لقراءة ممتازة.</p>
+					</div>
+					<div class="infoCard">
+						<h3>جاهز للموبايل</h3>
+						<p>تصميم متجاوب بالكامل على الهاتف والكمبيوتر.</p>
+					</div>
+					<div class="infoCard">
+						<h3>سلة + طلب</h3>
+						<p>الطلب يتم عبر نموذج بسيط ويمكن ربطه بخدمات لاحقًا.</p>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section id="checkout" class="section">
+			<div class="container">
+				<div class="section__head">
+					<h2>طلب الشراء</h2>
+					<p>املأ المعلومات وسيتم إنشاء رسالة طلب جاهزة للنسخ والإرسال.</p>
+				</div>
+
+				<div class="checkout">
+					<form id="orderForm" class="form">
+						<div class="form__row">
+							<div>
+								<label class="label" for="customerName">الاسم</label>
+								<input class="input" id="customerName" required placeholder="اكتب اسمك" />
+							</div>
+							<div>
+								<label class="label" for="phone">رقم الهاتف</label>
+								<input class="input" id="phone" required placeholder="مثال: 07xxxxxxxxx" />
+							</div>
+						</div>
+
+						<div>
+							<label class="label" for="address">العنوان</label>
+							<input class="input" id="address" required placeholder="المدينة / المنطقة / أقرب نقطة دالة" />
+						</div>
+
+						<div class="form__row">
+							<div>
+								<label class="label" for="delivery">طريقة الاستلام</label>
+								<select class="select" id="delivery">
+									<option value="توصيل">توصيل</option>
+									<option value="استلام من الفرع">استلام من الفرع</option>
+								</select>
+							</div>
+							<div>
+								<label class="label" for="payment">طريقة الدفع</label>
+								<select class="select" id="payment">
+									<option value="الدفع عند الاستلام">الدفع عند الاستلام</option>
+									<option value="تحويل">تحويل</option>
+								</select>
+							</div>
+						</div>
+
+						<label class="label" for="notes">ملاحظات (اختياري)</label>
+						<textarea class="textarea" id="notes" rows="3" placeholder="مثال: الرجاء الاتصال قبل التوصيل"></textarea>
+
+						<div class="form__actions">
+							<button class="btn btn--primary" type="submit">إنشاء رسالة الطلب</button>
+							<button class="btn btn--ghost" id="clearCartBtn" type="button">تفريغ السلة</button>
+						</div>
+					</form>
+
+					<div class="receipt">
+						<div class="receipt__head">
+							<h3>رسالة الطلب</h3>
+							<button class="btn btn--small" id="copyOrderBtn" type="button">نسخ</button>
+						</div>
+						<pre id="orderMessage" class="receipt__box">أضف منتجات للسلة ثم املأ النموذج…</pre>
+						<p class="hint">ملاحظة: هذا نموذج ثابت (Static). لإكمال الدفع أونلاين تحتاج ربط بوابة دفع/خادم.</p>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section id="faq" class="section section--alt">
+			<div class="container">
+				<div class="section__head">
+					<h2>أسئلة شائعة</h2>
+				</div>
+				<div class="faq">
+					<details open>
+						<summary>هل هذا متجر كامل مع دفع أونلاين؟</summary>
+						<p>حاليًا هذا نموذج احترافي ثابت يعرض المنتجات ويجمع الطلب. يمكن تطويره لاحقًا ليدعم الدفع أونلاين وربط شركة توصيل.</p>
+					</details>
+					<details>
+						<summary>كيف أغير المنتجات والأسعار؟</summary>
+						<p>افتح ملف <span class="mono">products.json</span> وعدّل الاسم والسعر والمقاسات والصور.</p>
+					</details>
+					<details>
+						<summary>هل يدعم واتساب؟</summary>
+						<p>رسالة الطلب جاهزة للنسخ، ويمكن لاحقًا إضافة زر إرسال مباشر لرقم واتساب.</p>
+					</details>
+				</div>
+			</div>
+		</section>
+	</main>
+
+	<footer class="footer">
+		<div class="container footer__inner">
+			<div>
+				<div class="brand__name">Father Store</div>
+				<div class="muted">© <span id="year"></span> جميع الحقوق محفوظة</div>
+			</div>
+			<div class="muted">واجهة تجريبية — قابلة للتطوير</div>
+		</div>
+	</footer>
+
+	<!-- Cart Drawer -->
+	<aside class="drawer" id="cartDrawer" aria-hidden="true">
+		<div class="drawer__overlay" id="drawerOverlay"></div>
+		<div class="drawer__panel" role="dialog" aria-modal="true" aria-label="سلة التسوق">
+			<div class="drawer__head">
+				<h3>السلة</h3>
+				<button class="icon-btn" id="closeCartBtn" type="button" aria-label="إغلاق السلة">✕</button>
+			</div>
+			<div class="drawer__body">
+				<div id="cartItems" class="cartItems"></div>
+			</div>
+			<div class="drawer__foot">
+				<div class="total">
+					<span>المجموع</span>
+					<strong id="cartTotal">0</strong>
+				</div>
+				<a class="btn btn--primary btn--block" href="#checkout" id="goCheckoutBtn">إكمال الطلب</a>
+			</div>
+		</div>
+	</aside>
+
+	<script src="products.js"></script>
+	<script src="app.js"></script>
+</body>
+</html>
